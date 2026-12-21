@@ -8,7 +8,7 @@ import datetime
 # =========================
 # 0. 기본 설정
 # =========================
-LATEST_ROUND = 1254
+LATEST_ROUND = 1255
 ml_cnt = 2
 stat_cnt = 3
 
